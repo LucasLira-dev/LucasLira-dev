@@ -9,7 +9,7 @@ Atualmente focado em desenvolvimento de aplicações modernas com as principais 
 
 - 🛠️ **Tecnologias principais:**
   <br>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,nodejs,nestjs" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,nodejs,nestjs" alt="Stack" />
 
 - 🚀 Gosto de criar interfaces intuitivas e sistemas escaláveis
 - 💬 Sempre aprendendo e compartilhando conhecimento
@@ -18,15 +18,15 @@ Atualmente focado em desenvolvimento de aplicações modernas com as principais 
 
 ## 📊 Minhas linguagens mais usadas
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LucasLira-dev&layout=compact&hide_title=true&langs_count=8&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=LucasLira-dev&layout=compact&hide_title=true&langs_count=8&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
 
 ---
 
 ## 🌟 Principais projetos
 
-- [tipmeunderground](https://tipmeunderground.vercel.app/)
-- [youCourse](https://youcourse-ivory.vercel.app/)
-- [mediLembrete](https://medi-lembrete.vercel.app/)
+- [ClinicFlow](https://clinic-frontend-kappa-eight.vercel.app/)
+- [EnglishTalkAI](https://english-talk-ai.vercel.app/)
+- [TechVerse](https://tech-front-theta.vercel.app/)
 
 
 ---
@@ -35,7 +35,7 @@ Atualmente focado em desenvolvimento de aplicações modernas com as principais 
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-mendess/)
 [![Gmail](https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasmndes.dev@gmail.com)
-[![Portfólio](https://img.shields.io/badge/-Portfólio-%23000000?style=for-the-badge&logo=firefox&logoColor=white)](https://lucassdev-portfolio.vercel.app/)
+[![Portfólio](https://img.shields.io/badge/-Portfólio-%23000000?style=for-the-badge&logo=firefox&logoColor=white)](https://lucass-portfolio.vercel.app/pt)
 
 ---
 
