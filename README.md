@@ -9,7 +9,9 @@ Atualmente focado em desenvolvimento de aplicações modernas com as principais 
 
 - 🛠️ **Tecnologias principais:**
   <br>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,nodejs,nestjs" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,python,react,nextjs,nodejs,nestjs,threejs,gsap" alt="Stack" />
+  <br>
+  Python · React Three Fiber · GSAP · LangChain · LangGraph
 
 - 🚀 Gosto de criar interfaces intuitivas e sistemas escaláveis
 - 💬 Sempre aprendendo e compartilhando conhecimento
@@ -27,6 +29,7 @@ Atualmente focado em desenvolvimento de aplicações modernas com as principais 
 - [ClinicFlow](https://clinic-frontend-kappa-eight.vercel.app/)
 - [EnglishTalkAI](https://english-talk-ai.vercel.app/)
 - [TechVerse](https://tech-front-theta.vercel.app/)
+- [Blueprint](https://blueprint-frontend-one.vercel.app/)
 
 
 ---
@@ -35,7 +38,7 @@ Atualmente focado em desenvolvimento de aplicações modernas com as principais 
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-mendess/)
 [![Gmail](https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasmndes.dev@gmail.com)
-[![Portfólio](https://img.shields.io/badge/-Portfólio-%23000000?style=for-the-badge&logo=firefox&logoColor=white)](https://lucass-portfolio.vercel.app/pt)
+[![Portfólio](https://img.shields.io/badge/-Portf%C3%B3lio-%23000000?style=for-the-badge&logo=firefox&logoColor=white)](https://portoflio2-pi.vercel.app/)
 
 ---
 
