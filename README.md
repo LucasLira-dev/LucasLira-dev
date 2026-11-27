@@ -37,6 +37,7 @@ Atualmente focado em desenvolvimento de aplicações modernas com as principais 
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-mendess/)
 [![Gmail](https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasmndes.dev@gmail.com)
+[![Portfólio](https://img.shields.io/badge/-Portf%C3%B3lio%20-%23000000?style=for-the-badge&logo=firefox&logoColor=white)](https://portoflio2-pi.vercel.app/)
 [![Portfólio 3D](https://img.shields.io/badge/-Portf%C3%B3lio%203D-%23000000?style=for-the-badge&logo=firefox&logoColor=white)](https://lucass-portfolio.vercel.app/pt)
 
 ---
