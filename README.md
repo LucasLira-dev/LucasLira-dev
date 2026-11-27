@@ -28,7 +28,6 @@ Atualmente focado em desenvolvimento de aplicações modernas com as principais 
 
 - [ClinicFlow](https://clinic-frontend-kappa-eight.vercel.app/)
 - [EnglishTalkAI](https://english-talk-ai.vercel.app/)
-- [TechVerse](https://tech-front-theta.vercel.app/)
 - [Blueprint](https://blueprint-frontend-one.vercel.app/)
 
 
